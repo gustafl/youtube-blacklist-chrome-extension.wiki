@@ -17,3 +17,20 @@ When blacklisting a user, that user's posts are instantly replaced by empty plac
 The template for blacklisted or whitelisted posts should be configurable.
 
 There should also be an option to remove a blacklisting or whitelisting from a user.
+
+Possible names:
+
+* Lalala
+
+## Server storage
+
+Another way of counteracting abuse of the service is to let every registration (i.e. blacklist or whitelist) be open and transparent, so that everyone can see who has blacklisted and whitelisted everyone else. This was, it's easier to spot fake users and trolls.
+
+Each registration should result in the following fields being stored:
+
+* target user (using a unique ID, such as channel url)
+* source user (using the login, if possible)
+* blacklist | whitelist
+* reason (spam | insult | ... )
+* timestamp for registration
+* some kind of link to the comment that triggered the registration
