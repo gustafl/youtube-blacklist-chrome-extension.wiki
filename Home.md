@@ -21,6 +21,7 @@ There should also be an option to remove a blacklisting or whitelisting from a u
 Possible names:
 
 * Lalala
+* Noise reduction
 
 ## Server storage
 
