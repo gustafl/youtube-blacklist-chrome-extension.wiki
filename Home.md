@@ -2,8 +2,12 @@
 
 ## Features
 
-* Blacklist users - Posts are hidden with placeholder, but can be revealed with a click. 
+* Blacklist users - Posts are hidden with placeholder, but can be revealed with a click.
 * Whitelist users - Posts are highlighted.
+* The toolbar button page has a button for disabling (and re-enabling) the script.
+* The toolbar button page has link to the options page.
+* The toolbar button page has statistics on how many comments where hidden and highlighted.
+* The options page has lists of blacklisted and whitelisted users, and ability to remove them from either list. There is also an option to reset both lists.
 
 Develop single-user experience first. Then try to expand it to crowdsourced.
 
@@ -22,6 +26,10 @@ Possible names:
 
 * Lalala
 * Noise reduction
+* Blacklist
+
+## Multiple chances?
+Consider having a threshold for blacklisting. The threshold would be an integer value stored along with the user name. A threshold value of 3 means users get 2 chances before they are actually filtered out. Comments from users with 1 and 2 marks should be marked somehow. There must also be a "blacklist immediately" option. All of this is probably version 2.0 functionality.
 
 ## Server storage
 
