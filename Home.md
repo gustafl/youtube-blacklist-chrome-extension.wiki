@@ -10,6 +10,8 @@
 * The options page has lists of blacklisted and whitelisted users, and ability to remove them from either list. There is also an option to reset both lists.
 * Hidden comments should have an optional bozo icon.
 
+In future version, copy the Labels feature from GitHub. In the options page, let users set up their own color-coded labels (e.g. spam, insult, etc), and make it easy to assign this label on a user when blacklisting them.
+
 Develop single-user experience first. Then try to expand it to crowdsourced.
 
 In a crowdsourced version, there is risk of abuse. For instance, if a sufficient number of trolls blacklist an innocent user, that person's may become invisible to other users of this extension. Being able to whitelist a user is one way of counteracting this, but whitelists can be abused too.
