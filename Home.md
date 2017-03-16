@@ -8,6 +8,7 @@
 * The toolbar button page has link to the options page.
 * The toolbar button page has statistics on how many comments where hidden and highlighted.
 * The options page has lists of blacklisted and whitelisted users, and ability to remove them from either list. There is also an option to reset both lists.
+* Hidden comments should have an optional bozo icon.
 
 Develop single-user experience first. Then try to expand it to crowdsourced.
 
