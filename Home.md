@@ -2,13 +2,12 @@
 
 ## Features
 
-* Blacklist users - Posts are hidden with placeholder, but can be revealed with a click.
+* Blacklist users - Comments by blacklisted users are automatically replaced by a placeholder text. The actual comments can be revealed with a click (when revealed, they cannot be hidden again).
 * Whitelist users - Posts are highlighted.
 * The toolbar button page has a button for disabling (and re-enabling) the script.
 * The toolbar button page has link to the options page.
 * The toolbar button page has statistics on how many comments where hidden and highlighted.
 * The options page has lists of blacklisted and whitelisted users, and ability to remove them from either list. There is also an option to reset both lists.
-* Hidden comments should have an optional bozo icon.
 
 In future version, copy the Labels feature from GitHub. In the options page, let users set up their own color-coded labels (e.g. spam, insult, etc), and make it easy to assign this label on a user when blacklisting them.
 
