@@ -29,6 +29,7 @@ Possible names:
 * Lalala
 * Noise reduction
 * Blacklist
+* Safe Space
 
 ## Multiple chances?
 Consider having a threshold for blacklisting. The threshold would be an integer value stored along with the user name. A threshold value of 3 means users get 2 chances before they are actually filtered out. Comments from users with 1 and 2 marks should be marked somehow. There must also be a "blacklist immediately" option. All of this is probably version 2.0 functionality.
