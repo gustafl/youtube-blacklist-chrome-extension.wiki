@@ -46,3 +46,23 @@ Each registration should result in the following fields being stored:
 * reason (spam | insult | ... )
 * timestamp for registration
 * some kind of link to the comment that triggered the registration
+
+## Multi-user features
+
+There are a number of problems with a multi-user version:
+
+* Risk of abuse
+* Performance/scalability
+* Amount of work
+
+### Abuse
+
+As the extension gains popularity​, it could become a tool for people to push an agenda, or to suppress dissidents. If the tool becomes sufficiently popular, some will use it to promote hate and propaganda. I can't think of a way to deal with this that will _not_ include human moderators.
+
+### Performance/scalability
+
+There is a performance cost in removing the posts of blacklisted users, and highlighting the posts of whitelisted users. The most performant way I can think of would be to collect the distinct data-ytid attributes on each loaded page, send them to a central server, and get them back with a number (-1 for blacklisted, 0 for neutral, 1 for whitelisted). I'm not sure how well this would scale when you get to millions of users in the blacklist/whitelist table. Also, I'm not sure if the server request would stall page loading, or if the page is first loaded with bozo comments which are then hidden.
+
+### Amount of work
+
+Building the multi-user features it a _much_ larger project that building a single-user version.
