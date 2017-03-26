@@ -1,3 +1,7 @@
 ## 2017-03-26
 
-Making a Chrome extension for YouTube is like hitting one showstopper after another. With today's total overhaul I have solved the hardest one yet - the _Show more_ button at the buttom of the comment section. I also had a problem with the content script not loading (which I solved by making the content script match pattern less specific), and that the `webRequest` event listeners would get -1 for `tabId` (which seems to have solved itself). There's lots of logging and remnants of failed attempts left in the code now, which I'll have to prune later.
+Making a Chrome extension for YouTube is like hitting one showstopper after another. With today's total overhaul I have solved the hardest one yet - dealing with the _Show more_ button at the buttom of the comment section. There was no way to set up an event listener and catch click events, because the button is not always there (if there are too few comments). In other cases, the comment secton may not be loaded yet, because it loads with a delay or not at all, depending on whether the user scrolls down. Rather than listening for click events, I was able to use the `webRequest` API to intercept the HTTP POST requests for more comments. There's some logging and remnants of failed attempts left in the code, which I'll have to prune, but it seems to work now.
+
+I also had a problem with the content script not loading (which I solved by making the content script match pattern less specific), and that the `webRequest` event listeners would get -1 for `tabId` (which seems to have solved itself). 
+
+Next up is to get the context menu working.
