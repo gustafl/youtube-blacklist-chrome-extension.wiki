@@ -1,6 +1,6 @@
 ## 2017-03-31
 
-I've just made the last commit in the 0.1.* milestone, and I'm very happy about the result so far. In the next milestone, I'll work on the popup and the overall visual appearance of the extension.
+I've just made the last commit in the 0.1.* milestone, and I'm very happy about the result so far. In the next milestone, I'll work on the popup and the overall visual appearance. I managed to shrink down the background code with a series of code cleanups, but the content script grew a lot instead. Maybe I can save a few lines using jQuery? jQuery would of course constitute more than half of the code, but it only adds 30 KB when packed into a `.crx` file (from 50 KB to 80 KB).
 
 ## 2017-03-26
 
