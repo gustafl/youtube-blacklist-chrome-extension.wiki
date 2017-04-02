@@ -1,6 +1,6 @@
 ## 2017-04-02
 
-After sacrificing another week-end on this extension, I've now completed the 0.2.* milestone and I'm well into the 0.3.* milestone. There are some important tasks left, but it's mostly about details at this point. I've decided to scrap the idea of whitelistings for various reasons.
+After sacrificing a third week-end on this extension, I've now completed the 0.2.* milestone and I'm well into 0.3.*. There are some important tasks left, but it's mostly about details at this point. I've decided to scrap the idea of whitelistings for various reasons.
 
 ## 2017-03-31
 
