@@ -1,0 +1,8 @@
+Chrome extensions usually needs a set of permissions to run (just like phone apps). The following is a list of permissions used by this extension, along with an explanation for why each permission is necessary.
+
+* `chrome.contextMenus` - This permission is used to add extra items to the chrome context menu. We use this to add the _Blacklist user_ item, and its submenu. This was deemed the least intrusive way to add users to the blacklist.
+* `chrome.notifications` - Blacklistings are acknowledged with a notification, which need the notification permission. Notifications are used to give direct feedback of success of failure.
+* `chrome.storage` - The blacklist and extension configuration are stored locally. This requires a permission too.
+* `chrome.tabs` - This permission allows an extention to get data about the tabs you have open (including the URL of each tab). We use this to check if you are on a YouTube watch page, and for finding the active tab.
+* `chrome.webRequest` - This permission is used to listed for AJAX responses. YouTube pages are not loaded in one go, but in parts. For instance, when you press the Show more button, it loads another batch of comments. We need this permission to listen for such batches of data, coming from YouTube. Using this permission means we had to implement this extension has a background page, not an event page.
+* `*://www.youtube.com/*` - This permissions assures you that the extension is not permitted to do anything anywhere except on YouTube.
