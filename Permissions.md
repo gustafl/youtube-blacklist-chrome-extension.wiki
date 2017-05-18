@@ -1,4 +1,4 @@
-Chrome extensions usually need a set of permissions to run (just like phone apps). The following is a list of permissions used by this extension, along with an explanation for why each permission is necessary.
+Like phone apps, Chrome extensions usually need a set of permissions to run. The following is a list of permissions used by this extension, along with an explanation for why each permission is necessary.
 
 * `chrome.contextMenus` - This permission is used to add extra items to the chrome context menu. I use this to add the _Blacklist user_ item, and its submenu. This was deemed the least intrusive way to add users to the blacklist.
 * `chrome.notifications` - Blacklistings are acknowledged with a notification, which need the notification permission. Notifications are used to give direct feedback of success of failure.
